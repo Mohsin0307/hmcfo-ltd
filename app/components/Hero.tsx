@@ -62,7 +62,7 @@ export default function Hero() {
               </p>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed mb-4">
-                At CPS LLC, we help businesses of all sizes operate smarter, grow faster, and achieve long-term success. Whether you need administrative support, financial management, strategic consultancy, or staffing solutions, our expert team delivers reliable, flexible, and cost-effective services tailored to your goals.
+                At NCCP LLC, we help businesses of all sizes operate smarter, grow faster, and achieve long-term success. Whether you need administrative support, financial management, strategic consultancy, or staffing solutions, our expert team delivers reliable, flexible, and cost-effective services tailored to your goals.
               </p>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
@@ -133,4 +133,5 @@ export default function Hero() {
       </div>
     </section>
   );
+
 }
